@@ -1,0 +1,6 @@
+id=coloros52_no_root_banner
+name=ColorOS 5.2 Root Banner Disabler
+version=v1.0
+versionCode=1
+author=Naitik4516
+description=Hides the persistent "Rooting of your phone has been detected" status-bar banner on ColorOS 5.2 (tested on Oppo A5s / CPH1909) by setting persist.sys.ce.version=true in memory via resetprop -n.
